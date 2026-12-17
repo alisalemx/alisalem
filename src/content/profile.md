@@ -28,7 +28,7 @@ roles:
     period: Jan 2023 – Aug 2025
     location: Toronto, ON
     description: >-
-      I owned Auth0's design system, which the Auth0 dashboard, documentation, and login tools are built on. For Okta's 2023 rebrand, I led the rebuild of the system's colour and type foundations. The rebuild brought 95% of components up to WCAG 2.2 AA contrast in light and dark themes. I also designed Auth0's first AI chat assistant.
+      I led Auth0's design system, which the Auth0 dashboard, documentation, and login tools are built on. For Okta's 2023 rebrand, I led the rebuild of the system's colour and type foundations. The rebuild brought 95% of components up to WCAG 2.2 AA contrast in light and dark themes. I also designed Auth0's first AI chat assistant.
   - company: Royal Bank of Canada
     url: https://www.rbcroyalbank.com
     role: Visual Design Lead, Design Platform
